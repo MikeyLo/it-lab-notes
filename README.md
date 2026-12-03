@@ -19,4 +19,4 @@ Pinged loopback (127.0.0.1), then my own IP, the gateway, 8.8.8.8 and google.com
 - Running Pi-hole on a dedicated Raspberry Pi for network-wide DNS filtering
 
 ## Up next
-DHCP release/renew, traceroute, ARP table, DNS lookups, and a physical button that cuts a device off the internet.# i
+DHCP release/renew, traceroute, ARP table, DNS lookups, and a physical button that cuts a device off the internet.
